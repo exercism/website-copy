@@ -2,4 +2,4 @@
 
 Issue reported by gdlint: %{description}
 
-File `%{file}`, line %{line}, column %{column}
+File `%{file}`, line(s) %{line}, column %{column}
